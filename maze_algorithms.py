@@ -99,7 +99,7 @@ class BFS:
                     frontier.append(child)
 
         return {"path": [], "visited": Visited, "found": False}
-
+# test
 class DFS:
     label = "DFS"
     def __init__(self, maze, start, goal):
@@ -287,13 +287,6 @@ class LocalBeamSearch:
                         if goal_test(child_state, self.goal):
                             return { "path": solution(child), "visited": Visited, "found": True }
                         neighbors_state.append(child)
-
-            if not neighbors_state:
-                return {
-                    "path": [],
-                    "visited": Visited,
-                    "found": False
-                }
 
             unique_candidates = {}
             for c in neighbors_state:
